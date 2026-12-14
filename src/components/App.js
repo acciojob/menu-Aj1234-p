@@ -117,7 +117,7 @@ function App() {
   }
    return(
     <>
-       <div className='container'>
+       <div className='container' id='main'>
         <div className='heading-container'>
            <h1>Our Menu</h1>
            <div className='heading-line'></div>
